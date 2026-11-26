@@ -1,0 +1,37 @@
+<idea-plugin>
+  <id>io.github.route.moonlight</id>
+  <name>Moonlight Italic</name>
+  <version>1.0.0</version>
+  <vendor email="d.vorotilin@gmail.com" url="https://github.com/route">Dmitry Vorotilin</vendor>
+
+  <change-notes><![CDATA[
+    <h2>1.0.0</h2>
+    <ul>
+      <li>Port Zed's Moonlight Italic theme to an editor color scheme built on Darcula and an
+          Islands Dark UI theme. Requires the Islands UI (2025.3 or later).</li>
+    </ul>
+  ]]></change-notes>
+
+  <description><![CDATA[
+    <p><img src="https://raw.githubusercontent.com/route/moonlight-theme/main/docs/preview.png"
+            width="820" alt="Moonlight Italic in RubyMine"></p>
+    <p>The <b>Moonlight Italic</b> palette as an editor color scheme and an Islands UI theme,
+    ported one to one from the Zed theme.</p>
+    <p>The UI inherits the bundled Islands Dark theme and only replaces its color palette,
+    so new components added in later IDE versions pick up Moonlight colors automatically.
+    The editor uses Moonlight's own colors: <code>#212337</code> background,
+    <code>#C8D3F5</code> text, italic <code>#7A88CF</code> comments and italic
+    <code>#AF9FFF</code> keywords, with the blue/pink/yellow/orange/mint/green accent set.</p>
+    <p>The scheme does not pin a font, so your global editor font, size and line spacing
+    are left untouched.</p>
+    <p>Palette by atomiks, Zed port by Rick van Assen. Source:
+    <a href="https://github.com/route/moonlight-theme">github.com/route/moonlight-theme</a>.</p>
+  ]]></description>
+
+  <depends>com.intellij.modules.platform</depends>
+  <idea-version since-build="253" />
+
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="413af5d0-63b7-4e6d-b805-15fb2674b96c" path="/Moonlight.theme.json" />
+  </extensions>
+</idea-plugin>
